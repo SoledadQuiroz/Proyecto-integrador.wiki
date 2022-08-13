@@ -18,9 +18,9 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 **respuestas**:
 
-1. se cometió una infracción ya que el caso no encajaría en ningún delito tipificado en el código penal 
+1. se cometió una infracción ya que el caso no encajaría en ningún delito tipificado en el código penal. Ya que en la ley 25.326 artículo 5 inciso c establece que no será necesario previo consentimiento.
 
-2. en este caso se estaría vulnerando el articulo 6 inciso a de la ley 25.326 ,debido a que no se "informo la finalidad de los datos", y el articulo 9 de dicha ley ,porque no se "adopto las medidas técnicas y organizativas para garantizar la seguridad y confidencialidad de los datos personales"
+2. en este caso se estaría vulnerando el articulo 6 inciso a de la ley 25.326 ,debido a que no se "informo la finalidad de los datos", y el articulo 9 de dicha ley ,porque no se "adopto las medidas técnicas y organizativas para garantizar la seguridad y confidencialidad de los datos personales", así como tambien los del inciso e de la misma ley el cual establece " La posibilidad del interesado de ejercer los derechos de acceso, rectificación y supresión de los datos".
 
 3. se puede solicitar a la empresa que quite los datos de la pagina y en caso de no responder se pude realizar la denuncia ante  Dirección Nacional de Protección de Datos Personales siguiendo los pasos de la siguiente pagina [denuncia](https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales#:~:text=Si%20una%20empresa%20u%20organismo,suprimir%20informaci%C3%B3n%20incorrecta%2C%20pod%C3%A9s%20denunciarlo.&text=Ten%C3%A9s%20derecho%20a%20acceder%2C%20rectificar,de%20Protecci%C3%B3n%20de%20Datos%20Personales.) porque es el organismo encargado de darle tratamiento a las infracciones de este tipo
 
