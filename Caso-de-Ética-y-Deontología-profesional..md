@@ -1,3 +1,5 @@
+**consigna**:
+
 Leer el siguiente caso práctico y a continuación respondan las preguntas formuladas de manera GRUPAL.
 Caso Práctico: El Sr. Julián Almada, es dueño de una “Veterinaria y peluquería canina” en Córdoba y contrata los servicios de un programador web, para  que cree una página web con el fin de promocionar su negocio.
 En la misma le pidió al programador que subiera algunas fotos de algunas mascotas que habían sido atendidas en su veterinaria o en la peluquería canina. Para ello le dio al programador las fichas de las mascotas, donde estaba la foto de algunos de ellos y los datos de sus dueños.
@@ -8,22 +10,18 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 1)	Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
 
-Se cometio una infraccion, ya que no se comunico de un principio q los datos proporcionados serian cargados a una base de datos.
-
 2)	Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
-
-Ley 25.326, articulo 6, el cual dice:
-
-Cuando se recaben datos personales se deberá informar previamente a sus titulares en forma expresa y clara:
-a) La finalidad para la que serán tratados y quiénes pueden ser sus destinatarios o clase de destinatarios;
-b) La existencia del archivo, registro, banco de datos, electrónico o de cualquier otro tipo, de que se trate y la identidad y domicilio de su responsable;
-
 
 3)	Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
-ante la Dirección Nacional de Protección de Datos Personales, porque si bien el consentimiento no es necesario cuando se trata de dichos datos, no se aviso previamente q los datos serian cargados en una pagina, y además no esta cargado en Dirección Nacional de Protección de Datos Personales.
-
 4)	Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-El programador no tiene responsabilidad alguna, ya que no se le aclaro los datos que debia subir. Los dueños tampoco, ya que llenan un formulario para que tengan un contacto por cualquier cosa.
-Dueño: la responsabilidad de un tratamiento adecuado de datos personales y las consecuencias que puede causar en el caso de no cumplirlo, recae sobre cada persona que maneja o tiene contacto con tal información, y debería tener sus raíces en códigos de conducta y finalmente la ética profesional y humana, de respetar y no perjudicar los derechos humanos y no hacer daño
+**respuestas**:
+
+1. se cometió una infracción ya que el caso no encajaría en ningún delito tipificado en el código penal 
+
+2. en esta caso se estaría vulnerando el articulo 6 inciso a de la ley 25.326 ya que no se "informo la finalidad de los datos" .y el articulo 9 de dicha ley porque no se "adopto las medidas técnicas y organizativas para garantizar la seguridad y confidencialidad de los datos personales"
+
+3. se puede solicitar a la empresa que quite los datos de la pagina y en caso de no responder se pude realizar la denuncia ante  Dirección Nacional de Protección de Datos Personales siguiendo los pasos de la siguiente pagina [denuncia](https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales#:~:text=Si%20una%20empresa%20u%20organismo,suprimir%20informaci%C3%B3n%20incorrecta%2C%20pod%C3%A9s%20denunciarlo.&text=Ten%C3%A9s%20derecho%20a%20acceder%2C%20rectificar,de%20Protecci%C3%B3n%20de%20Datos%20Personales.) porque es el organismo encargado de darle tratamiento a las infracciones de este tipo
+
+4. en este caso el responsable de la publicación de los datos seria el dueño de la veterinaria ,puesto que dichos datos surgen de una relación contractual con el cliente, y este no toma las medidas pertinentes para asegurarse que dichos datos no se hagan de estado publico  
